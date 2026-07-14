@@ -1,0 +1,4 @@
+{
+  "_comment": "content-source de-dupe ledger. One entry per piece already repurposed, keyed by Google Doc id. A row in the tracker whose doc_id is here is NEVER repurposed again. Remove an entry by hand to force a fresh take.",
+  "processed": []
+}
